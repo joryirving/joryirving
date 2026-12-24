@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jory Irving&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 254, Total Commits  (last year) : 7907, Total PRs: 2578, Total Issues: 1451, Contributed to (last year): 43</desc>
+        <desc id="descId">Total Stars Earned: 254, Total Commits  (last year) : 7932, Total PRs: 2583, Total Issues: 1452, Contributed to (last year): 43</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 16.858907957582215;
+        stroke-dashoffset: 16.85890795673704;
       }
     }
   
